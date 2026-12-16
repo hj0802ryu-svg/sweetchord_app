@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweet Chord 앱 소개</title>
+<meta name="claude:search" content="기타 코드·지판 학습 안드로이드 앱 Sweet Chord의 소개 랜딩 페이지. 코드북, 코드 진행 레시피, 지판 암기 드릴, 튜너 기능을 코드 다이어그램 그림과 함께 소개하고 Google Play 다운로드 버튼으로 연결한다. 베이지 바탕에 올리브·테라코타 색의 따뜻한 앱 홍보 페이지, 링크인바이오 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ece2,#1f1a15);--card:light-dark(#fffaf3,#2a241d);--ink:light-dark(#2b2118,#f3ece2);--soft:light-dark(#6b5a4a,#c7b8a6);--olive:light-dark(#5c6b34,#a8b874);--terra:light-dark(#c0573e,#e07a5f);--mustard:#e8b33a;--line:light-dark(#e2d6c6,#3b332a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:900}
+a{color:inherit}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--terra);color:#fff;font-weight:700;font-size:17px;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font-size:18px;font-weight:900}
+nav a{font-size:15px;color:var(--soft);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+</style>
+<nav><b>Sweet Chord</b><a href="https://www.instagram.com/sweetchord_gt/">@sweetchord_gt</a></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(32px,5.4vw,52px);line-height:1.12}
+.hero p.lead{font-size:clamp(16px,1.8vw,18px);color:var(--soft);max-width:34em;margin:18px 0 26px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font-size:14px;color:var(--soft)}
+.meta span{display:inline-flex;align-items:center;gap:6px}
+.meta span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--olive)}
+.hint{font-size:13px;color:var(--soft);margin-top:12px}
+.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/18;border-radius:38px;background:#2b2118;padding:12px;box-shadow:0 30px 40px -22px rgba(43,33,24,.55),inset 0 0 0 2px #4a3a2c}
+.screen{height:100%;border-radius:28px;background:#fffaf3;color:#2b2118;padding:20px 14px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.screen .top{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.screen .top i{font-style:normal;color:#c0573e}
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.keys span{font-size:11px;text-align:center;padding:4px 0;border-radius:6px;background:#f0e6d8}
+.keys span.on{background:#c0573e;color:#fff}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1}
+.grid4 div{background:#f6efe4;border-radius:12px;padding:6px 4px 2px;text-align:center;font-size:12px;font-weight:700}
+.grid4 svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.phone{width:min(260px,70vw)}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>코드를 찾는 데서 끝나지 않는 기타 연습장</h1>
+    <p class="lead">코드 폼 찾기, 진행 만들기, 지판 외우기, 튜닝까지. 기타 연습에 필요한 것만 한 앱에 모았어요.</p>
+    <a class="btn" id="play1" href="https://play.google.com/store/apps/details?id=com.sweetchord.app">
+      <svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1.5 18 11 2 20.5Z" fill="#fff"/></svg>
+      Google Play에서 받기
+    </a>
+    <div class="meta"><span>무료</span><span>안드로이드 7.0 이상</span><span>로그인 없음</span><span>오프라인 동작</span></div>
+    <p class="hint">버튼이 열리지 않으면 Play 스토어에서 “Sweet Chord”를 검색하세요.</p>
+  </div>
+  <div class="phone" aria-label="Sweet Chord 코드북 화면 그림">
+    <div class="screen">
+      <div class="top"><span>코드북</span><i>C 루트</i></div>
+      <div class="keys"><span class="on">C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>A</span></div>
+      <div class="grid4" id="mini"></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.feat{background:var(--card);border-block:1px solid var(--line)}
+.feat h2,.walk h2,.more h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:28px}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.f{padding:24px;border-radius:20px;background:var(--bg)}
+.f h3{font-size:21px;margin-bottom:6px}
+.f .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--olive);margin-bottom:10px}
+.f p{margin:0;color:var(--soft)}
+.f ul{margin:12px 0 0;padding-left:18px}
+.f li{margin:4px 0}
+@media(max-width:700px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section class="band feat"><div class="wrap">
+  <h2>네 가지 도구, 하나의 연습 흐름</h2>
+  <div class="fgrid" id="feats"></div>
+</div></section>
+
+<style>
+.walk .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.walk p{color:var(--soft);margin:0 0 12px}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.prog div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 6px 6px;text-align:center;font-weight:900;font-size:18px}
+.prog div.new{border-color:var(--terra);box-shadow:0 0 0 2px var(--terra) inset}
+.prog svg{width:100%;height:auto;display:block}
+.bass{display:flex;justify-content:space-around;margin-top:14px;font-weight:900;font-size:22px;color:var(--terra)}
+.bass span:not(:last-child)::after{content:"→";margin-left:14px;color:var(--soft);font-weight:400}
+@media(max-width:700px){.walk .row{grid-template-columns:1fr}}
+</style>
+<section class="band walk"><div class="wrap row">
+  <div>
+    <h2>C – G – Am, 베이스만 바꿔도 달라져요</h2>
+    <p>G를 G/B로 바꾸면 베이스가 C → B → A로 한 음씩 걸어 내려갑니다. 코드 레시피에 진행을 넣으면 이런 베이스 라인 후보를 앱이 찾아 줘요.</p>
+    <p>장르를 고르면 C를 Cmaj7으로, G7을 G13으로처럼 분위기에 맞는 대체 코드도 제안합니다.</p>
+  </div>
+  <div>
+    <div class="prog" id="prog"></div>
+    <div class="bass"><span>C</span><span>B</span><span>A</span></div>
+  </div>
+</div></section>
+
+<style>
+.more{background:var(--olive);color:#fffaf3}
+.more h2{color:#fffaf3}
+.mlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;list-style:none;margin:0;padding:0}
+.mlist li{padding:14px 0;border-top:1px solid rgba(255,250,243,.3)}
+.mlist b{display:block;font-size:17px}
+.mlist span{font-size:14px;opacity:.85}
+@media(max-width:800px){.mlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.mlist{grid-template-columns:1fr}}
+</style>
+<section class="band more"><div class="wrap">
+  <h2>그 밖에</h2>
+  <ul class="mlist" id="more"></ul>
+</div></section>
+
+<style>
+.cta{text-align:center}
+.cta h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
+.cta p{color:var(--soft);margin:0 0 24px}
+.ig{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;color:var(--terra);font-weight:700;text-decoration:none}
+footer{padding:20px max(5vw,16px) 32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;border-top:1px solid var(--line)}
+footer a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+</style>
+<section class="band cta"><div class="wrap">
+  <h2>오늘 연습, 60초부터</h2>
+  <p>무료로 받아서 코드북부터 열어 보세요.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.sweetchord.app">
+    <svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1.5 18 11 2 20.5Z" fill="#fff"/></svg>
+    Google Play에서 받기
+  </a><br>
+  <a class="ig" href="https://www.instagram.com/sweetchord_gt/">기타 치는 직장인 밴드 공감툰 · 인스타그램 @sweetchord_gt</a>
+</div></section>
+<footer>
+  <span>© Sweet Chord</span>
+  <a href="https://hj0802ryu-svg.github.io/sweetchord-privacy/privacy-policy.html">개인정보처리방침</a>
+</footer>
+
+<script>
+{
+  // frets per string, 6th → 1st. -1 = muted, 0 = open
+  const chords = {
+    C:[-1,3,2,0,1,0], G:[3,2,0,0,0,3], Am:[-1,0,2,2,1,0],
+    F:[1,3,3,2,1,1], 'G/B':[-1,2,0,0,0,3], Cmaj7:[-1,3,2,0,0,0]
+  };
+  const diag = (f, barre) => {
+    const W=70,H=78,x0=10,y0=16,dx=10,dy=14;
+    let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
+    s+=`<rect x="${x0}" y="${y0-2}" width="${dx*5}" height="3" fill="currentColor"/>`;
+    for(let i=0;i<6;i++) s+=`<line x1="${x0+i*dx}" y1="${y0}" x2="${x0+i*dx}" y2="${y0+dy*4}" stroke="currentColor" stroke-opacity=".45"/>`;
+    for(let j=1;j<=4;j++) s+=`<line x1="${x0}" y1="${y0+j*dy}" x2="${x0+dx*5}" y2="${y0+j*dy}" stroke="currentColor" stroke-opacity=".45"/>`;
+    if(barre) s+=`<rect x="${x0-4}" y="${y0+dy/2-4}" width="${dx*5+8}" height="8" rx="4" fill="#5c6b34"/>`;
+    f.forEach((v,i)=>{
+      const x=x0+i*dx;
+      if(v<0) s+=`<text x="${x}" y="${y0-6}" font-size="8" text-anchor="middle" fill="currentColor">×</text>`;
+      else if(v===0) s+=`<circle cx="${x}" cy="${y0-8}" r="2.6" fill="none" stroke="currentColor"/>`;
+      else if(!(barre && v===1)) s+=`<circle cx="${x}" cy="${y0+(v-.5)*dy}" r="4.2" fill="#5c6b34"/>`;
+    });
+    return s+'</svg>';
+  };
+  const card = n => `<div>${diag(chords[n], n==='F')}${n}</div>`;
+  document.getElementById('mini').innerHTML = ['C','Cmaj7','G','F'].map(card).join('');
+  document.getElementById('prog').innerHTML = ['C','G/B','Am'].map(n=>`<div class="${n==='G/B'?'new':''}">${diag(chords[n])}${n}</div>`).join('');
+
+  const feats = [
+    ['코드북','잡을 수 있는 폼만','37가지 코드 종류를 12개 루트로. maj7·m7부터 13sus4·m11 같은 확장 코드, C/E 같은 분수 코드까지 보여 줘요.',['손가락이 실제로 닿는 운지만 골라서 표시','지판에 직접 찍으면 코드 이름을 알려주는 거꾸로 찾기']],
+    ['코드 레시피','진행을 만들고 다듬기','코드를 순서대로 넣으면 조성을 자동으로 찾아 줘요.',['재즈·블루스·록·팝·발라드에 맞는 대체 코드 제안','베이스 라인 후보와 포지션별 진행 보기']],
+    ['지판 암기','하루 60초 드릴','지판에 점이 찍히면 음 이름을 답하는 훈련이에요. 틀린 자리는 더 자주, 맞힌 자리는 가끔 다시 나와요.',['약한 자리를 보여주는 히트맵','익숙해지면 음정·코드톤 단계로 확장']],
+    ['튜너','앰프 없이 일렉도','폰 마이크만으로 일렉기타 생소리를 잡을 수 있게 만들었어요.',['5가지 튜닝: Standard, Drop D, Half Step Down, DADGAD, Open G','녹음은 저장하지 않고 기기 밖으로 보내지 않아요']]
+  ];
+  document.getElementById('feats').innerHTML = feats.map(([t,g,p,l])=>
+    `<article class="f"><span class="tag">${g}</span><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+  const more = [
+    ['왼손잡이 모드','지판과 다이어그램을 좌우 반전'],
+    ['진행 저장·내보내기','만든 진행을 PNG·PDF로'],
+    ['로그인 없음','모든 기록은 내 폰에만 저장'],
+    ['오프라인 동작','인터넷은 광고 표시에만 사용'],
+    ['광고 제거 ₩2,500','한 번 결제로 계속, 개발자에게 커피 한 잔'],
+    ['한국어 · English','두 언어 지원']
+  ];
+  document.getElementById('more').innerHTML = more.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
