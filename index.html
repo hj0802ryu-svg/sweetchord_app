@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sweet Chord 앱 소개</title>
-<meta name="claude:search" content="기타 코드·지판 학습 안드로이드 앱 Sweet Chord의 소개 랜딩 페이지. 코드북, 코드 진행 레시피, 지판 암기 드릴, 튜너, 메트로놈 기능을 코드 다이어그램 그림과 함께 소개하고 Google Play 다운로드 버튼으로 연결한다. 베이지 바탕에 올리브·테라코타 색의 따뜻한 앱 홍보 페이지, 링크인바이오 페이지.">
+<meta name="claude:search" content="기타 코드·지판 학습 안드로이드 앱 Sweet Chord의 소개 랜딩 페이지. 코드북, 코드 진행 레시피, 지판 암기 드릴, 변칙 튜닝을 지원하는 튜너, 메트로놈 기능을 코드 다이어그램 그림과 함께 소개하고 Google Play 다운로드 버튼으로 연결한다. 베이지 바탕에 올리브·테라코타 색의 따뜻한 앱 홍보 페이지, 링크인바이오 페이지.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -180,8 +180,8 @@ footer a{text-decoration:none;min-height:44px;display:inline-flex;align-items:ce
     ['코드북','잡을 수 있는 폼만','37가지 코드 종류를 12개 루트로. maj7·m7부터 13sus4·m11 같은 확장 코드, C/E 같은 분수 코드까지 보여 줘요.',['손가락이 실제로 닿는 운지만 골라서 표시','지판에 직접 찍으면 코드 이름을 알려주는 거꾸로 찾기']],
     ['코드 레시피','진행을 만들고 다듬기','코드를 순서대로 넣으면 조성을 자동으로 찾아 줘요.',['재즈·블루스·록·팝·발라드에 맞는 대체 코드 제안','베이스 라인 후보와 포지션별 진행 보기']],
     ['지판 암기','하루 60초 드릴','지판에 점이 찍히면 음 이름을 답하는 훈련이에요. 틀린 자리는 더 자주, 맞힌 자리는 가끔 다시 나와요.',['약한 자리를 보여주는 히트맵','익숙해지면 음정·코드톤 단계로 확장']],
-    ['튜너','앰프 없이 일렉도','폰 마이크만으로 일렉기타 생소리를 잡을 수 있게 만들었어요.',['5가지 튜닝: Standard, Drop D, Half Step Down, DADGAD, Open G','녹음은 저장하지 않고 기기 밖으로 보내지 않아요']],
-    ['메트로놈','소리와 화면이 같은 박에','30~240 BPM, 2/4·3/4·4/4·6/8 박자. 탭 템포로 원하는 빠르기를 바로 잡을 수 있어요.',['8분·16분·셋잇단·셔플·당김음 리듬과 스트럼 방향 표시','Pendulum·Dot·Swing 세 가지 화면','다른 탭으로 옮겨도 박을 계속 유지']]
+    ['튜너','앰프 없이 일렉도, 변칙 튜닝도','폰 마이크만으로 일렉기타 생소리를 잡아요. 소리 크기가 아니라 음정의 확실성으로 판단해서 작은 소리도 놓치지 않아요.',['9가지 튜닝: Standard, Half Step Down, Full Step Down, Drop D, Double Drop D, DADGAD, Open G, Open D, Open E','고른 튜닝은 코드북과 레시피에도 그대로 적용','기준음 440Hz 외에 415Hz, 430~450Hz 선택','낮은 줄 튜닝의 저음도 잡고, 전원 험에는 속지 않고, 맞음 표시는 깜빡이지 않게','녹음은 저장하지 않고 기기 밖으로 보내지 않아요']],
+    ['메트로놈','소리와 화면이 같은 박에','30~240 BPM, 2/4·3/4·4/4·6/8·12/8 박자. 탭 템포로 원하는 빠르기를 바로 잡을 수 있어요.',['8분·16분·셋잇단·셔플·당김음 리듬과 스트럼 방향 표시','당김음에서는 치지 않는 박에 약한 가이드 소리를 내서 박을 놓치지 않게','Pendulum·Dot·Swing 세 가지 화면','다른 탭으로 옮겨도 박을 계속 유지']]
   ];
   document.getElementById('feats').innerHTML = feats.map(([t,g,p,l])=>
     `<article class="f"><span class="tag">${g}</span><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
